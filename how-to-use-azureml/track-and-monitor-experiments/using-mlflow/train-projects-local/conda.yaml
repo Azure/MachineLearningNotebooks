@@ -1,13 +1,15 @@
 # Copyright (c) Microsoft. All rights reserved.
-#  Licensed under the MIT license.
-name: mlflow-example
+# Licensed under the MIT license.
+name: mlflow-example38
 channels:
-  - defaults
+ - defaults
 dependencies:
-  - numpy>=1.14.3
-  - pandas>=1.0.0
-  - scikit-learn=0.19.1
-  - pip
-  - pip:
-    - mlflow
-    - azureml-mlflow
+ - python=3.8
+ - numpy>=1.14.3
+ - pandas>=1.0.0
+ - scikit-learn=1.1.3
+ - pip
+ - pip:
+   - mlflow
+   - azureml-mlflow
+   - azure-storage-blob>=12.22.0
