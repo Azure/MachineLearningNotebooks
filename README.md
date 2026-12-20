@@ -1,43 +1,54 @@
-# Azure Machine Learning Python SDK notebooks
+# Azure Machine Learning Python SDK Notebooks
 
-### **With the introduction of AzureML SDK v2, this samples repository for the v1 SDK is now deprecated and will not be monitored or updated. Users are encouraged to visit the [v2 SDK samples repository](https://github.com/Azure/azureml-examples) instead for up-to-date and enhanced examples of how to build, train, and deploy machine learning models with AzureML's newest features.**
+### Important Notice
 
-Welcome to the Azure Machine Learning Python SDK notebooks repository!
+With the introduction of Azure Machine Learning SDK v2, this repository containing samples for SDK v1 has been deprecated and is no longer actively maintained.
 
-## Getting started
+Users are encouraged to explore the [Azure Machine Learning SDK v2 samples repository](https://github.com/Azure/azureml-examples) for the latest examples and guidance on building, training, and deploying machine learning models using the updated SDK.
 
-These notebooks are recommended for use in an Azure Machine Learning [Compute Instance](https://docs.microsoft.com/azure/machine-learning/concept-compute-instance), where you can run them without any additional set up.
+Welcome to the Azure Machine Learning Python SDK Notebooks repository! This repository provides sample notebooks to help developers and data scientists explore Azure Machine Learning capabilities.
 
-However, the notebooks can be run in any development environment with the correct `azureml` packages installed.
+## Getting Started
 
-Install the `azureml.core` Python package:
+These notebooks are recommended for use in an Azure Machine Learning [Compute Instance](https://learn.microsoft.com/azure/machine-learning/concept-compute-instance), where most of the required environment setup is already available.
 
-```sh
+However, you can also run these notebooks in your local development environment or other supported environments by installing the required Azure ML packages.
+
+### Install the Core Package
+
+```bash
 pip install azureml-core
 ```
 
-Install additional packages as needed:
+### Install Additional Packages
 
-```sh
+Depending on the notebook or functionality you want to use, install the required packages:
+
+```bash
 pip install azureml-mlflow
 pip install azureml-dataset-runtime
 pip install azureml-automl-runtime
 pip install azureml-pipeline
 pip install azureml-pipeline-steps
-...
 ```
 
-We recommend starting with one of the [quickstarts](tutorials/compute-instance-quickstarts).
+Install additional dependencies as needed.
+
+We recommend starting with the available [Quickstart Tutorials](tutorials/compute-instance-quickstarts) to understand the basics of Azure Machine Learning.
 
 ## Contributing
 
-This repository is a push-only mirror. Pull requests are ignored.
+This repository is a push-only mirror. Pull requests submitted to this repository are not accepted or monitored.
 
 ## Code of Conduct
 
-This project has adopted the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/). Please see the [code of conduct](CODE_OF_CONDUCT.md) for details.
+This project follows the [Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/).
 
-## Reference
+Please review the [Code of Conduct](CODE_OF_CONDUCT.md) for more information.
 
-- [Documentation](https://docs.microsoft.com/azure/machine-learning)
+## References
+
+- [Azure Machine Learning Documentation](https://learn.microsoft.com/azure/machine-learning/)
+- [Azure Machine Learning SDK v2 Examples](https://github.com/Azure/azureml-examples)
+- [Azure Machine Learning Python SDK Documentation](https://learn.microsoft.com/python/api/overview/azure/ml/)
 
